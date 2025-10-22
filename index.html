@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToxTalk</title>
+    <link rel="icon" href="public/logo2.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top-navbar">
+        <div class="navbar-container">
+          <a class="logo" href="#/">
+            <img src="public/logo2.png" alt="ToxTalk logo" />
+            <span class="brand">ToxTalk</span>
+          </a>
+          
+          <nav class="nav">
+            <a class="nav-link" href="#/">
+              <span class="nav-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                </svg>
+              </span>
+              Home
+            </a>
+            <div class="nav-dropdown">
+              <a class="nav-link" href="#/metamizol">
+                <span class="nav-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M17.8 2.8C16.2 1.2 14.2 1.2 12.6 2.8L2.8 12.6c-1.6 1.6-1.6 3.6 0 5.2l5.2 5.2c1.6 1.6 3.6 1.6 5.2 0l9.8-9.8c1.6-1.6 1.6-3.6 0-5.2l-5.2-5.2zM13 7l-6 6h4v4l6-6h-4V7z"/>
+                  </svg>
+                </span>
+                Substâncias Ativas
+                <svg class="dropdown-arrow" viewBox="0 0 24 24">
+                  <path d="M7 10l5 5 5-5z"/>
+                </svg>
+              </a>
+              <div class="dropdown-menu">
+                <a class="dropdown-item" href="#/metamizol">Metamizol</a>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main id="app-root" class="content" role="main" aria-live="polite"></main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
+
